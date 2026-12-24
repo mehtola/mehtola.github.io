@@ -6,7 +6,7 @@
   <title>Väinö Mehtola</title>
   <style>
     body {
-      max-width: 39rem;
+      max-width: 46rem;
       margin: clamp(2rem, 8vw, 5rem) auto;
       padding: 0 1.25rem;
       font: 1.125rem/1.55 Georgia, serif;
@@ -17,6 +17,13 @@
     a { color: #174ca0; text-underline-offset: 0.15em; }
     a:hover { color: #111; }
     p { text-wrap: pretty; }
+    .intro p:first-child { margin-top: 0; }
+    .intro p:last-child { margin-bottom: 0; }
+    .intro img { display: block; width: min(65%, 15rem); height: auto; margin: 1.6em auto 0; }
+    @media (min-width: 40rem) {
+      .intro { display: grid; grid-template-columns: 1fr 34%; gap: 2rem; align-items: start; }
+      .intro img { width: 100%; margin: 0.3em 0 0; }
+    }
     ul { padding-left: 1.15em; }
     li { text-wrap: balance; }
     li + li { margin-top: 0.6em; }
@@ -26,22 +33,28 @@
   <main>
     <h1>Väinö Mehtola</h1>
 
-    <p>Hello there, nice to e-meet you! I’m Väinö from Finland, and I’m interested in quantum algorithms, all the way
-    from their theoretical foundations to their execution on real hardware for practical applications.</p>
+    <div class="intro">
+      <div>
+        <p>Hello there, nice to e-meet you! I’m Väinö from Finland, and I’m interested in quantum algorithms, all the way
+        from their theoretical foundations to their execution on real hardware for practical applications.</p>
 
-    <p>I currently work as a research scientist in <a href="https://www.vttresearch.com/en/ourservices/quantum-computing">VTT</a>’s
-    Quantum Algorithms and Software team in Espoo, focusing on quantum machine learning.</p>
+        <p>I currently work as a research scientist in <a href="https://www.vttresearch.com/en/ourservices/quantum-computing">VTT</a>’s
+        Quantum Algorithms and Software team in Espoo, focusing on quantum machine learning.</p>
 
-    <p>Right now, I work on the trainability and classical hardness of IQP circuits
-    with the help of graph theory (preprint out soon).</p>
+        <p>Right now, I work on the trainability and classical hardness of IQP circuits
+        with the help of graph theory (preprint out soon).</p>
 
-    <!-- Add a paragraph about your personal interests here, between <p> and </p>. -->
+        <!-- Add a paragraph about your personal interests here, between <p> and </p>. -->
 
-    <p>
-      <a href="mailto:vaino.mehtola@vtt.fi">Email</a> ·
-      <a href="https://github.com/mehtola">GitHub</a> ·
-      <a href="https://fi.linkedin.com/in/v%C3%A4in%C3%B6-mehtola-65b5a5198">LinkedIn</a>
-    </p>
+        <p>Feel free to reach out to me!<br>
+          <a href="mailto:vaino.mehtola@vtt.fi">Email</a> ·
+          <a href="https://github.com/mehtola">GitHub</a> ·
+          <a href="https://fi.linkedin.com/in/v%C3%A4in%C3%B6-mehtola-65b5a5198">LinkedIn</a>
+        </p>
+      </div>
+      <img src="900_Ivan-Shishkin_Pine%20forest-GIGAPIXEL.jpg" width="900" height="1190"
+           alt="A lone figure on a sunlit path through tall pines in Ivan Shishkin’s Pine Forest.">
+    </div>
 
     <h2>Selected papers</h2>
     <ul>
