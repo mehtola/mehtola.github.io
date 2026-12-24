@@ -13,7 +13,7 @@
       color: #202020;
     }
     h1, h2 { line-height: 1.2; }
-    h2 { font-size: 1.35em; margin: 1.6em 0 0; }
+    h2 { font-size: 1.35em; margin: 1.6em 0 0; text-wrap: balance; }
     a { color: #174ca0; text-underline-offset: 0.15em; }
     a:hover { color: #111; }
     p { text-wrap: pretty; }
@@ -29,6 +29,8 @@
     ul { padding-left: 1.15em; }
     li { text-wrap: balance; }
     li + li { margin-top: 0.6em; }
+    li p { margin: 0.15em 0 0; font-size: 1rem; text-wrap: balance; }
+    time, .dates { white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -66,6 +68,24 @@
       <li><a href="https://arxiv.org/abs/2605.01716">Towards real-time control of a CartPole system on a quantum computer</a></li>
       <li><a href="https://arxiv.org/abs/2511.04243">Twirlator: A Pipeline for Analyzing Subgroup Symmetry Effects in Quantum Machine Learning Ansatzes</a></li>
       <li><a href="https://doi.org/10.22323/1.485.0634">Group Invariance in Quantum Fidelity Kernels for Vector Boson Scattering at the LHC</a> (Master's thesis)</li>
+    </ul>
+
+    <h2 id="events">Recent talks, posters, and research visits</h2>
+    <ul>
+      <li>
+        <em>Graph Families for Anticoncentrating yet Trainable Two-Local IQP Born Machines</em>
+        <p>Talk at the <a href="https://fcai.fi/calendar/2026/12/4/fcai-sig-ai-and-quantum-computing">FCAI-SIG meeting on AI and Quantum Computing</a>
+        in Espoo (<time datetime="2026-12-04">4 Dec 2026</time>).</p>
+        <p>Talk during a research visit to the Computational Quantum Physics group at
+        <a href="https://ethz.ch/en.html">ETH Zurich</a> (<time datetime="2026-11-30">30 Nov 2026</time>).</p>
+      </li>
+      <li>
+        <em>Anticoncentration and Fourier Visibility in Two-Local IQP Born Machines</em>
+        <p>Poster at <a href="https://www.jyu.fi/en/events/finnish-quantum-days-2026">Finnish Quantum Days</a>
+        in Jyväskylä (<time datetime="2026-09-09">9 Sep 2026</time>).</p>
+        <p>Poster and lightning talk at <a href="https://fqc-conf.github.io/#program">Foundations of Quantum Computing</a>
+        in London (<span class="dates"><time datetime="2026-09-02">2</time>–<time datetime="2026-09-04">4 Sep 2026</time></span>).</p>
+      </li>
     </ul>
   </main>
 </body>
